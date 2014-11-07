@@ -3,7 +3,7 @@
 #+EMAIL:     stormwatch@espiga4.com.ar
 #+DATE:      2014-11-07
 #+DESCRIPTION: Breve biografía
-#+KEYWORDS: música, flauta, clarinete
+#+KEYWORDS: música, flauta, clarinete, duo
 #+LANGUAGE:  es
 #+OPTIONS:   H:3 num:nil toc:nil \n:nil @:t ::t |:t ^:t -:t f:t *:t <:t
 #+OPTIONS:   TeX:t LaTeX:t skip:nil d:nil todo:t pri:nil tags:not-in-toc
@@ -63,8 +63,8 @@ bailarines.
 # and International Affairs.
 
 El /Duo Soufflé/ se ha presentado en el festival de música
-contemporánea /Wien Modern/, en los cursos de Darmstadt, /neue musik
-st ruprecht, Alte Schmiede Vienna/, Radio austíaca 1 (Ö1) y en la
-/Wiener Musikverein/. En 2013 el duo fue aceptado para el programa
-NASOM (/The New Austrian Sound of Music/) del Ministerio Federal Para
-Asuntos Europeos e Internacionales.
+contemporánea /Wien Modern/, en los cursos de Darmstadt, en /neue
+musik st ruprecht/, en /Alte Schmiede Vienna/, en la Radio austíaca 1
+(Ö1) y en el /Wiener Musikverein/. En 2013 el duo fue aceptado para el
+programa NASOM (/The New Austrian Sound of Music/) del Ministerio
+Federal Para Asuntos Europeos e Internacionales.
