@@ -1,3 +1,21 @@
+#+TITLE:     Doris Nicoletti
+#+AUTHOR:    Ezequiel Birman
+#+EMAIL:     stormwatch@0crash.com.ar
+#+DATE:      2014-11-07
+#+DESCRIPTION: Breve biografía
+#+KEYWORDS: música, flauta, clarinete, duo
+#+LANGUAGE:  es
+#+OPTIONS:   H:3 num:nil toc:nil \n:nil @:t ::t |:t ^:t -:t f:t *:t <:t
+#+OPTIONS:   TeX:t LaTeX:t skip:nil d:nil todo:t pri:nil tags:not-in-toc
+#+OPTIONS:   email:t timestamp:t creator:t
+#+INFOJS_OPT: view:nil toc:nil ltoc:t mouse:underline buttons:0 path:http://orgmode.org/org-info.js
+#+EXPORT_SELECT_TAGS: export
+#+EXPORT_EXCLUDE_TAGS: noexport
+#+LINK_UP:   
+#+LINK_HOME: 
+#+XSLT:
+
+
 # Doris Nicoletti was born in Graz/Austria in 1983 and began her
 # musical education at the Graz conservatory. After completing her
 # high school education she commenced her instrumental studies at the
