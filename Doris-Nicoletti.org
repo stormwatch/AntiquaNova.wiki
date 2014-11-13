@@ -1,15 +1,15 @@
-Doris Nicoletti was born in Graz/Austria in 1983 and began her musical
-education at the Graz conservatory. After completing her high school
-education she commenced her instrumental studies at the
-J.M.Hauer-Conservatory in Wiener Neustadt, and also studied Sociology
-at the University of Vienna. In 2005 she continued her flute-studies
-with Barbara Gisler-Haase at the University of Music and Performing
-Arts in Vienna, where she was completing her master&rsquo;s degree
-in 2012. Other important teachers were Eva Furrer (Klangforum Wien),
-Philippe Bernold (CNSMD Lyon), Chiara Tonelli (Mahler Chamber
-Orchestra).
+# Doris Nicoletti was born in Graz/Austria in 1983 and began her musical
+# education at the Graz conservatory. After completing her high school
+# education she commenced her instrumental studies at the
+# J.M.Hauer-Conservatory in Wiener Neustadt, and also studied Sociology
+# at the University of Vienna. In 2005 she continued her flute-studies
+# with Barbara Gisler-Haase at the University of Music and Performing
+# Arts in Vienna, where she was completing her master&rsquo;s degree
+# in 2012. Other important teachers were Eva Furrer (Klangforum Wien),
+# Philippe Bernold (CNSMD Lyon), Chiara Tonelli (Mahler Chamber
+# Orchestra).
 
-doris nicoletti nació en Graz, Austria en 1983 y comenzó su educación
+Doris Nicoletti nació en Graz, Austria en 1983 y comenzó su educación
 musical en el conservatorio de Graz. Tras completar la escuela escuela
 secundaria comenzó sus estudios instrumentales en el [[http://www.hauerkons.wiener-neustadt.at][Conservatorio JM
 Hauer]] en Wiener Neustadt y también estudió sociología en la
