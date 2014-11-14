@@ -32,14 +32,16 @@ las obras, algo que Torquati hizo excepcionalmente bien en su
 dscinante programa. Dio cuenta no sólo de cómo Torquati toca el piano,
 sino de cómo escucha y piensa acerca de la música. Todo el programa
 mostraba tales contrastes sorprendentes debidos a este músico
-atento. --Anthony Tommasini, New York Times
+atento.\\
+  --Anthony Tommasini, New York Times
 #+END_QUOTE
 
 # “A vibrant pianist, excellent overall”
 # Boston Globe
 
 #+BEGIN_QUOTE
-Un pianista brillante, excelente en general. -- Boston Globe
+Un pianista brillante, excelente en general.\\
+  -- Boston Globe
 #+END_QUOTE
 
 # “Italian pianist Emanuele Torquati was fascinating for his deep
@@ -49,7 +51,8 @@ Un pianista brillante, excelente en general. -- Boston Globe
 #+BEGIN_QUOTE
 El pianista italiano Emanuele Torquati resultó fascinante por su
 inmersión profunda en la música y su capacidad para transmitir las
-obras de compositores muy diferentes. --Czech Music Quarterly
+obras de compositores muy diferentes.\\
+  --Czech Music Quarterly
 #+END_QUOTE
 
 # Emanuele Torquati is rapidly gaining international recognition for
