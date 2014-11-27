@@ -1,0 +1,52 @@
+#+TITLE:     Alessandro Perini
+#+AUTHOR:    Ezequiel Birman
+#+EMAIL:     stormwatch@espiga4.com.ar
+#+DATE:      2014-11-27
+#+DESCRIPTION: Breve biografía
+#+KEYWORDS: música, compositor, electrónica
+#+LANGUAGE:  es
+#+OPTIONS:   H:3 num:nil toc:nil \n:nil @:t ::t |:t ^:t -:t f:t *:t <:t
+#+OPTIONS:   TeX:t LaTeX:t skip:nil d:nil todo:t pri:nil tags:not-in-toc
+#+OPTIONS:   email:t timestamp:t creator:t
+#+INFOJS_OPT: view:nil toc:nil ltoc:t mouse:underline buttons:0 path:http://orgmode.org/org-info.js
+#+EXPORT_SELECT_TAGS: export
+#+EXPORT_EXCLUDE_TAGS: noexport
+#+LINK_UP:   
+#+LINK_HOME: 
+#+XSLT:
+
+Alessandro Perini nació en 1983 en Italia. Èl estudio composición (con
+Luca Francesconi e Ivan Fedele entre otros), música electronica y
+ciencias de la comunicación musical en Italia y Suecia.
+
+Su producción artística abarca desde música instrumental a trabajos
+audiovisuales y trabajos de luces con un enfoque particular entre el
+sonido y la percepción visual. Sus composiciones han sido ejecutadas
+en Italia y en el extranjero en festivales tales como Biennale di
+Venezia (Italia), Festival Futura (Francia), Open Spaces (Alemania),
+Connect Festival (Suecia), Procesas (Lituania), UNM 2012 (Islandia),
+Moscow Forum (Rusia), Tempus Fugit(Argentina). En el verano de 2014
+estaba en residencia en Fondazione Spinola Banna per L’Arte (Italia),
+y empezó una investigación sobre la vibración y el sonido táctil
+financiado por Kulturbryggan, incluyendo proyectos en Darmstadt
+Ferienkurse y una residencia en Park in progress (Belgica). En el 2015
+sera artista en residencia en la Fondazione Bartoli-Felter (Italia).
+
+Como un artista de medios, èl fundo en el 2004 Gruppo Làbun, un trio
+de investigación de multimedia premiado con premios tales como Digital
+Arts Award (Tokio 2006) y desde 2010 ha estado colaborando con Fabio
+Monni como gruppoGrupo un duo basado en Malmo (Suecia), recientemente
+galardonado en el Fresh Minds Festival y en el Marzo Rossi Prize,
+Italia.
+
+Sus videos e instalaciones han sido exhibidos o visualizados en
+festivales alrededor del mundo y premiados en MagmArt, Premio Arte
+Novara, Arrivano i Corti, Marsciano Arte Giovani, Profezie Presenti,
+La città in lore. Entre las exhibiciones de grupos mas prestigiosos
+están “A.N.G.E.L.I e tracce d’ infinito” (Lugano Switzerland),
+“Gameplay” (Omaha, USA), Flow Interrupted” (Chicago, USA), “La
+Colomba” (Venice, Italy), “Art Cycle” (Newark, USA).
+
+Èl ha estado dando cursos en producción audio visual para las artes en
+el conservatorio de Como en Italia y en departamento de composición
+(curso de música electronica) en la academia de música de Malmo.
