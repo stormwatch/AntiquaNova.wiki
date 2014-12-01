@@ -57,7 +57,7 @@ Viena, La Ópera de Cámara de Viena y otras.
 # clarinet and bassclarinet. Besides her intense work with "Duo
 # Soufflé", she has premiered serveral works as a soloist, and performed
 # in various ensembles at festivals such as Wien Modern and Klangspuren
-# Schwaz (Austria), Bienale Mùsica Hoje (Brazil), Proyecto de
+# Schwaz (Austria), Bienale Música Hoje (Brazil), Proyecto de
 # Intercambio Mexico-Austria and at the Austrian Cultural Forum in New
 # York. She is founding member of the Ensemble Platypus, and has
 # performed with Ensemble Reconsil, Ensemble Phace, "Kapelle für Neue
@@ -68,7 +68,7 @@ diálogo con compositores y por la exploración de las posibilidades
 sonoras del clarinete y del clarinete bajo. Además de su intenso
 trabajo en /Duo Soufflé/, ha estrenado muchas obras solistas, y tocó
 con varios ensambles en festivales como /[[http://www.wienmodern.at/][Wien Modern]]/ y /[[http://www.klangspuren.at/klangspuren-schwaz][Klangspuren
-Schwaz]]/ (Austria), /[[/http://bienalmusicahoje.com/][Bienale Mùsica Hoje]]/ (Brazil), Proyecto de
+Schwaz]]/ (Austria), /[[/http://bienalmusicahoje.com/][Bienale Música Hoje]]/ (Brasil), Proyecto de
 Intercambio Mexico-Austria y en el [[http://www.acfny.org/home/][Foro Cultural Austríaco en New
 York]]. Es miembro fundadora del [[http://platypusensemble.wordpress.com/][Ensemble Platypus]], y ha tocado con el
 [[http://www.ensemblereconsil.com/][Ensemble Reconsil]], el [[http://phace.at][Ensemble Phace]], el /[[http://windkraftmusic.com/][Kapelle für Neue Musik
