@@ -14,55 +14,6 @@
 #+DESCRIPTION: Breve biografía
 #+KEYWORDS: música, compositor, electrónica
 
-
-# Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
-# Ivan Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano
-# Scodanibbio, Philip Glass, Matteo Franceschini, Andrea Agostini,
-# Valerio Murat, Kristian Ireland. They premiered music by Marco Momi
-# and Ryan Carter (world premiere), Odd Sneeggen, Mayke Nas, Guido
-# Baggiani (Italian premiere). Andrea Portera, Ryan Carter and Luiz
-# E. Casteloes have dedicated new compositions to the Maurice Quartet.
-
-# The Quartet has performed "Tensio" by Philippe Manoury, one of the
-# most important experimental composition in new music, at Festival
-# ManiFeste 2015 of IRCAM in Paris, after a study session at
-# "Association Pro Quartet" and Citè des Arts, with the valuable help of
-# Franck Chevalier (Quatuor Diotima) and Gregoire Lorieux.
-
-# Quartetto Maurice has performed in many important events and
-# festivals: Venice Biennale 2013, "Minifest II" in Strasbourg (France),
-# festival "Encontres de Compositores" in Mallorca (Spain), Festival
-# "Tzil Meudcan" in Tel Aviv, "Italian Academy" of Columbia University
-# in New York, "Rassegna Nuova Musica" in Macerata, festival "Playit"
-# and "Festival Villa Romana" in Florence, "Festival Nuova Musica" in
-# Treviso, "International music festival Fajr " in Teheran (Iran), "All
-# frontiers" in Gradisca d'Isonzo with Mika Vainio (Pan Sonic), in Dal
-# Verme Theater in Milan, “Festival dei Due Mondi” in Spoleto, Quirino
-# Teather in Rome, “Auditorium Sinopoli” in Fiesole, Bibiena Theater in
-# Mantova, Tortona Theater, "Gubbio Music Festival", "International
-# Festival" in Imola.
-
-# The Quartet has also performed in quintet formation with pianists
-# Alberto Carnevale Ricci and Leonardo Zunica.
-
-# The Quartet cooperated with /nu/thing, a collective of Italian
-# composers (Eric Maestri, Andrea Sarto, Andrea Agostini, Raffaele
-# Grimaldi, Daniele Ghisi).
-
-# The quartet recives support by CIDIM, comitato nazionale italiano
-# musica, and De Sono Associazione per la Musica.
-
-# The independent jury of Kranichstein Music Prize within International
-# Summer Course for New Music Darmstadt 2016 comprising the composer
-# Joanna Bailie, the accordionist Eva Zöllner and the curator Thorbjørn
-# Tønder Hansen, awarded a fellowship for participation at the 2018
-# Darmstadt Summer Course to Quartetto Maurice for best interpratation.
-
-#     Georgia Privitera: violin Laura Bertolino: violin Francesco
-#     Vernero: alto Aline Privitera: cello
-
-
-
 # Vincitore del XXXV Premio della Critica Musicale "Franco Abbiati" 2015
 # dedicato a Piero Farulli, il Quartetto Maurice è stato fondato nel
 # 2002, grazie all'ispirazione del Trio Debussy e di Giacomo Agazzini
@@ -70,19 +21,9 @@
 
 # One of the winners of "Franco Abbiati" Prize 2015, Quartetto Maurice
 # was founded in 2002 in Turin with the endorsement of the Trio Debussy
-# and Giacomo Agazzini (Turin Quartet). In 2009 it graduated at the
-# Special Quartet Course of the Fiesole School of Music (Florence,
-# Italy) with Andrea Nannoni. During the course the Maurice Quartet
-# followed the prestigious ECMA Project and studied with some of the
-# world’s most important professors of chamber music: Piero Farulli
-# (Quartetto Italiano), Hatto Beyerle (Alban Berg), Gyorgy and Marta
-# Kurtag, Andreas Keller (Keller Quartet), Peter Cropper (Linsday
-# Quartet), Vladimir Mendellssohn (Enesco Quartet), Andrea Nannoni,
-# Milan Skampa (Smetana Quartet). The Quartet also studied with
-# Christophe Giovaninetti (Ysaye Quartet/Elysèe Quartet) in Paris and
-# attended a masterclass with Josef Klusoň (Prazak Quartet).
+# and Giacomo Agazzini (Turin Quartet).
 
-Ganadores del XXXV Premio de la /Crítica Musical «Franco Abbiati»
+Ganadores del /XXXV Premio de la Crítica Musical «Franco Abbiati»
 2015/ dedicado a Piero Farulli, el Cuarteto Maurice se fundó en el año
 2002, gracias a la inspiración del Trio Debussy y de Giacomo Agazzini
 (Caurteto de Torino).
@@ -102,25 +43,59 @@ Ganadores del XXXV Premio de la /Crítica Musical «Franco Abbiati»
 # (Quatuor Diotima), Josef Klusoň (Prazak Quartet), Helmut Lachenmann e
 # Philippe Manoury.
 
+# In 2009 it graduated at the Special Quartet Course of the Fiesole
+# School of Music (Florence, Italy) with Andrea Nannoni. During the
+# course the Maurice Quartet followed the prestigious ECMA Project and
+# studied with some of the world’s most important professors of
+# chamber music: Piero Farulli (Quartetto Italiano), Hatto Beyerle
+# (Alban Berg), Gyorgy and Marta Kurtag, Andreas Keller (Keller
+# Quartet), Peter Cropper (Linsday Quartet), Vladimir Mendellssohn
+# (Enesco Quartet), Andrea Nannoni, Milan Skampa (Smetana
+# Quartet). The Quartet also studied with Christophe Giovaninetti
+# (Ysaye Quartet/Elysèe Quartet) in Paris and attended a masterclass
+# with Josef Klusoň (Prazak Quartet).
+
+El cuarteto cursó estudios y se graduó con honores en 2009 del /Curso
+Especial de Cuarteto de la Escuela de Música de Fiesole/ (Florencia)
+bajo la guía de Andrea Nannoni. Paralelamente frecuentó la prestigiosa
+/Academia del Cuarteto/ con los profesores más importantes de música
+de cámara: Hatto Beyerle (Cuarteto Alban Berg), György y Marta Kurtág,
+Andreas Keller (Cuarteto Keller), Peter Cropper (Cuarteto Linsday),
+Piero Farulli (Cuarteto Italiano), Vladimir Mendellssohn (Cuarteto
+Enesco). Segue lezioni con Christophe Giovaninetti (Cuartetto Ysaye)
+
 # Quartetto Maurice has specialised in contemporary music with Roham de
 # Saram and Irvine Arditti Philippe Manoury (Arditti Quartet), Francesco
 # Dillon (Prometeo Quartet) Helmut Lachenmann and Philippe Manoury.
 
-El cuarteto estudió y se diplomó brillantemente en 2009 
 
 # I quattro interpreti manifestano sin dall'inizio del loro percorso
 # l’esigenza di porre in primo piano la musica contemporanea, fino a
-# farla diventare l'essenza artistica del Quartetto. Il repertorio
-# comprende musiche del Novecento storico fino ad arrivare a György
-# Ligeti, Iannis Xenakis, Helmut Lachenmann, Ivan Fedele, Fausto
-# Romitelli, Georg Friedrich Haas, Stefano Scodanibbio, Philiph Glass,
-# Matteo Franceschini, Marco Momi, Andrea Agostini, Valerio Murat, Odd
-# Sneeggen, Mayke Nas, Kristian Ireland... Alcuni compositori hanno
-# dedicato al Quartetto Maurice i loro nuovi lavori: Andrea Portera,
-# Luiz E. Casteloes, Ryan Carter e Silvia Borzelli e hanno collaborato
-# con il collettivo di compositori italiani "nuthing" (Eric Maestri,
-# Marco Momi, Andrea Agostini, Daniele Ghisi, Andrea Sarto, Raffaele
-# Grimaldi).
+# farla diventare l'essenza artistica del Quartetto.
+
+
+# Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
+# Ivan Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano
+# Scodanibbio, Philip Glass, Matteo Franceschini, Andrea Agostini,
+# Valerio Murat, Kristian Ireland. They premiered music by Marco Momi
+# and Ryan Carter (world premiere), Odd Sneeggen, Mayke Nas, Guido
+# Baggiani (Italian premiere). Andrea Portera, Ryan Carter and Luiz
+# E. Casteloes have dedicated new compositions to the Maurice Quartet.
+
+# Il repertorio comprende musiche del Novecento storico fino ad
+# arrivare a György Ligeti, Iannis Xenakis, Helmut Lachenmann, Ivan
+# Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano Scodanibbio,
+# Philiph Glass, Matteo Franceschini, Marco Momi, Andrea Agostini,
+# Valerio Murat, Odd Sneeggen, Mayke Nas, Kristian Ireland... Alcuni
+# compositori hanno dedicato al Quartetto Maurice i loro nuovi lavori:
+# Andrea Portera, Luiz E. Casteloes, Ryan Carter e Silvia Borzelli e
+# hanno collaborato con il collettivo di compositori italiani
+# "nuthing" (Eric Maestri, Marco Momi, Andrea Agostini, Daniele Ghisi,
+# Andrea Sarto, Raffaele Grimaldi).
+
+# The Quartet cooperated with /nu/thing, a collective of Italian
+# composers (Eric Maestri, Andrea Sarto, Andrea Agostini, Raffaele
+# Grimaldi, Daniele Ghisi).
 
 # Il Quartetto ha eseguito "Tensio" di Philippe Manoury, una delle
 # composizioni più all'avanguardia nel campo della sperimentazione di
@@ -129,6 +104,13 @@ El cuarteto estudió y se diplomó brillantemente en 2009
 # presso l' associazione "Pro Quartet" e la "Citè des Arts", con il
 # prezioso aiuto di Franck Chevalier (Quatuor Diotima) e Gregoire
 # Lorieux (IRCAM).
+
+# The Quartet has performed "Tensio" by Philippe Manoury, one of the
+# most important experimental composition in new music, at Festival
+# ManiFeste 2015 of IRCAM in Paris, after a study session at
+# "Association Pro Quartet" and Citè des Arts, with the valuable help
+# of Franck Chevalier (Quatuor Diotima) and Gregoire Lorieux.
+
 
 # Il Quartetto si è esibito inoltre in concerti in tutta Italia e
 # all'estero, tra i quali: Biennale di Venezia 2013, per la stagione
@@ -145,13 +127,33 @@ El cuarteto estudió y se diplomó brillantemente en 2009
 # Mantova, al "Festival dei Due Mondi" di Spoleto, al Circolo della
 # Stampa di Torino, al Teatro Vittoria di Torino.
 
+# Quartetto Maurice has performed in many important events and
+# festivals: Venice Biennale 2013, "Minifest II" in Strasbourg (France),
+# festival "Encontres de Compositores" in Mallorca (Spain), Festival
+# "Tzil Meudcan" in Tel Aviv, "Italian Academy" of Columbia University
+# in New York, "Rassegna Nuova Musica" in Macerata, festival "Playit"
+# and "Festival Villa Romana" in Florence, "Festival Nuova Musica" in
+# Treviso, "International music festival Fajr " in Teheran (Iran), "All
+# frontiers" in Gradisca d'Isonzo with Mika Vainio (Pan Sonic), in Dal
+# Verme Theater in Milan, “Festival dei Due Mondi” in Spoleto, Quirino
+# Teather in Rome, “Auditorium Sinopoli” in Fiesole, Bibiena Theater in
+# Mantova, Tortona Theater, "Gubbio Music Festival", "International
+# Festival" in Imola.
+
 # Il Quartetto è stato selezionato dall'associazione "Piero Farulli" per
 # il progetto "Le Dimore del Quartetto" e riceve sostegno dal "CIDIM",
 # comitato nazionale italiano musica, e dalla "De Sono Associazione per
 # la musica".
 
+# The quartet recives support by CIDIM, comitato nazionale italiano
+# musica, and De Sono Associazione per la Musica.
+
 # Nella formazione di quintetto ha collaborato con i pianisti Alberto
 # Carnevale Ricci e Leonardo Zunica.
+
+# The Quartet has also performed in quintet formation with pianists
+# Alberto Carnevale Ricci and Leonardo Zunica.
+
 
 # Il Quartetto Maurice è anche direttore artistico di alcuni eventi
 # culturali: collabora con l'associazione "La Terra Galleggiante" nella
@@ -168,6 +170,13 @@ El cuarteto estudió y se diplomó brillantemente en 2009
 # contemporanea di Darmstadt. Il premio è stato assegnato dalla giuria
 # del Kranichstein Music Prize composta da Joanna Bailie, Eva Zöllner e
 # Thorbjørn Tønder Hansen.
+
+# The independent jury of Kranichstein Music Prize within International
+# Summer Course for New Music Darmstadt 2016 comprising the composer
+# Joanna Bailie, the accordionist Eva Zöllner and the curator Thorbjørn
+# Tønder Hansen, awarded a fellowship for participation at the 2018
+# Darmstadt Summer Course to Quartetto Maurice for best interpratation.
+
 
  
 
