@@ -27,7 +27,7 @@ dedicato a Piero Farulli, il Quartetto Maurice è stato fondato nel
 
 Ganadores del XXXV Premio de la Crítica Musical /Franco Abbiati/ 2015
 dedicado a Piero Farulli, el Cuarteto Maurice se fundó en el año 2002,
-gracias a la inspiración del Trio Debussy y de Giacomo Agazzini
+gracias a la inspiración del Trío Debussy y de Giacomo Agazzini
 (Caurteto de Turín).
 
 
@@ -72,7 +72,7 @@ Andreas Keller (Cuarteto Keller), Peter Cropper (Cuarteto Linsday),
 Piero Farulli (Cuarteto Italiano), Vladimir Mendellssohn (Cuarteto
 Enesco). También estudió con Christophe Giovaninetti (Cuarteto Ysaye)
 en Paris durante un año en el Conservatorio de París. Por último,
-explora el repertorio contemporáneo con Roham de Saram, Irvine
+exploró el repertorio contemporáneo con Roham de Saram, Irvine
 Arditti, Lucas Fels y Graeme Jennings, del Cuarteto Arditti, Francesco
 Dillon (Cuarteto Prometo), Franck Chevalier (Cuarteto Diotima), Josef
 Klusoň (Cuarteto Prazak), Helmut Lachenmann y Philippe Manoury.
@@ -87,9 +87,9 @@ farla diventare l'essenza artistica del Quartetto.
 #+RESULTS:
 : Los cuatro artistas se manifiestan desde el principio de su camino la necesidad de centrar la atención en la música contemporánea, hasta que se convierte en la esencia artística del Cuarteto.
 
-Los cuatro intérpretes manifiestan desde el principio de su camino la
-exigencia de poner la música contemporánea en primer plano de modo que
-ella devenga en la escencia artística del cuarteto.
+Los cuatro intérpretes han manifiestado desde el principio de su
+camino la exigencia de poner la música contemporánea en primer plano
+de modo que ella devenga en la escencia artística del cuarteto.
 
 
 # Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
