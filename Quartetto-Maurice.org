@@ -12,7 +12,7 @@
 #+CREATOR: Emacs 24.5.1 (Org mode 8.3.4)
 
 #+DESCRIPTION: Breve biografía
-#+KEYWORDS: música, compositor, electrónica
+#+KEYWORDS: música, cuarteto, cuerdas
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Vincitore del XXXV Premio della Critica Musicale "Franco Abbiati" 2015
@@ -84,10 +84,7 @@ l’esigenza di porre in primo piano la musica contemporanea, fino a
 farla diventare l'essenza artistica del Quartetto.
 #+END_SRC
 
-+Los cuatro intérpretes han manifiestado desde el principio de su
-camino la exigencia de poner la música contemporánea en primer plano
-de modo que ella sea su escencia artística.+
-
++Los cuatro intérpretes han manifiestado desde el principio de su camino la exigencia de poner la música contemporánea en primer plano de modo que ella sea su escencia artística.+
 
 #+BEGIN_SRC translate :src it :dest es :exports none
   Il repertorio comprende musiche del Novecento storico fino ad arrivare
@@ -102,7 +99,7 @@ de modo que ella sea su escencia artística.+
   Raffaele Grimaldi).
 #+END_SRC
 
-#+BEGIN_SRC translate :src en :dest es
+#+BEGIN_SRC translate :src en :dest es :exports none
 Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
 Ivan Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano
 Scodanibbio, Philip Glass, Matteo Franceschini, Andrea Agostini,
@@ -184,18 +181,18 @@ Stampa di Torino, al Teatro Vittoria di Torino.
 # Festival" in Imola.
 
 El Cuarteto también ha realizado conciertos en toda Italia y en el
-extranjero, entre ellos: Bienal de Venecia de 2013, music@villaroma
-(Florencia, 2012 y 2013), Minifest de Music de Demain (Estrasburgo),
-Academia italiana de la Universidad de Columbia (Nueva York), Tzlil
-Meudcan (Tel Aviv), Rassegna di Nuova Musica (Macerata), Playit
-(Florencia), Nuova Musica (Treviso), Encontres de Compositores
-(Mallorca). All Frontiers (Gradisca d'Isonzo) donde colaboró ​​con Mika
-Vainio (Pan sonic), para el Fajr International Music Festival
-(Teherán), Ferme de Villefavard (Francia), Teatro Dal Verme (Milán),
-Piccolo Regio (Turín), Teatro Bibiena (Mantua), el Festival dei Due
-Mondi (Spoleto), Circolo della Stampa (Turín), Teatro Vittoria
-(Turín). Teatro de Tortona (Piamonte), Festival Musical de Gubbio
-(Umbría), Festival Internacional de Imola (Emilia-Romagna).
+extranjero: Bienal de Venecia de 2013, music@villaroma (Florencia,
+2012 y 2013), Minifest de Music de Demain (Estrasburgo), Academia
+italiana de la Universidad de Columbia (Nueva York), Tzlil Meudcan
+(Tel Aviv), Rassegna di Nuova Musica (Macerata), Playit (Florencia),
+Nuova Musica (Treviso), Encontres de Compositores (Mallorca). All
+Frontiers (Gradisca d'Isonzo) donde colaboró ​​con Mika Vainio (Pan
+sonic), para el Fajr International Music Festival (Teherán), Ferme de
+Villefavard (Francia), Teatro Dal Verme (Milán), Piccolo Regio
+(Turín), Teatro Bibiena (Mantua), el Festival dei Due Mondi (Spoleto),
+Circolo della Stampa (Turín), Teatro Vittoria (Turín). Teatro de
+Tortona (Piamonte), Festival Musical de Gubbio (Umbría), Festival
+Internacional de Imola (Emilia-Romagna).
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 # Il Quartetto è stato selezionato dall'associazione "Piero Farulli" per
@@ -204,13 +201,13 @@ Mondi (Spoleto), Circolo della Stampa (Turín), Teatro Vittoria
 # la musica".
 #+END_SRC
 
+# The quartet recives support by CIDIM, comitato nazionale italiano
+# musica, and De Sono Associazione per la Musica.
+
 El cuarteto fue seleccionado por la Asociación Piero Farulli para el
 proyecto /Le Dimore del Quartetto/ y recibió el apoyo del Comité
 Nacional Italiano para la Música y de la Asociación para la Música /De
 Sono/.
-
-# The quartet recives support by CIDIM, comitato nazionale italiano
-# musica, and De Sono Associazione per la Musica.
 
 # Nella formazione di quintetto ha collaborato con i pianisti Alberto
 # Carnevale Ricci e Leonardo Zunica.
@@ -233,15 +230,7 @@ y Leonardo Zunica.
   pinerolese “Fahrenhote”.
 #+END_SRC
 
-+El Cuarteto Maurice es también director artístico de varios eventos
-culturales: colabora con la asociación /La Terra Galleggiante/ en la
-dirección artística del festival de teatro, música y danza /In
-Prossimità/, ha colaborado en Turín con la galería de arte
-contemporáneo /Cripta Settequattrosette/ para el mini festival de
-música contemporánea «4», fue el promotor y director artístico de la
-Transition Classic Orchestra (orquesta de cuerdas de música
-contemporánea dirigida por Carlo Boccadoro) y del festival de música
-de Pinerolo /Fahrenhote/.+
++El Cuarteto Maurice es también director artístico de varios eventos culturales: colabora con la asociación /La Terra Galleggiante/ en la dirección artística del festival de teatro, música y danza /In Prossimità/, ha colaborado en Turín con la galería de arte contemporáneo /Cripta Settequattrosette/ para el mini festival de música contemporánea «4», fue el promotor y director artístico de la Transition Classic Orchestra (orquesta de cuerdas de música contemporánea dirigida por Carlo Boccadoro) y del festival de música de Pinerolo /Fahrenhote/.+
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Nel 2016 il quartetto riceve una borsa di studio come migliore
