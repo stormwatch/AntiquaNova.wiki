@@ -15,6 +15,35 @@
 #+LINK_HOME: 
 #+XSLT:
 
+#+BEGIN_SRC translate :src en :dest es :exports none
+  Francesco Dillon (b.Turin, 1973) already has a brilliant international
+  career to his credit, characterised by the originality and variety of
+  the repertoire that he has embraced. As a soloist he has performed on
+  such prestigious concert stages as the Konzerthaus in Vienna, the
+  Muziekgebouw in Amsterdam, the Berlin Philharmonie, the Herkulessaal
+  of Munich, the Laeiszhalle in Hamburg, the Jordan Hall in Boston and
+  the Colon Theatre of Buenos Aires, with such orchestras as the Italian
+  National Radio Orchestra (RAI), the Southwest Radio Symphony Orchestra
+  of Stuttgart, the Radio Symphony Orchestra of Vienna, the Orchestra of
+  the Colon Theatre, Ensemble Resonanz, Oulu Sinfonia Finland, and the
+  Tuscany Regional Orchestra (ORT). Most recently he made an acclaimed
+  debut with the Philharmonic Orchestra of La Scala, Milan, conducted by
+  Susanna Mallki.
+#+END_SRC
+
+Francesco Dillon (Turín, 1973) ya cuenta con una brillante carrera
+internacional en su haber, que se caracteriza por la originalidad y la
+variedad del repertorio que ha abrazado. Como solista ha actuado en
+tales etapas de gran prestigio como el Konzerthaus de Viena, el
+Muziekgebouw de Amsterdam, la Filarmónica de Berlín, la Herkulessaal
+de Munich, el Laeiszhalle de Hamburgo, el Salón Jordan en Boston y el
+Teatro Colón de Buenos Aires, con orquestas como la Orquesta de la
+RAI, la Orquesta Sinfónica de la SWR de Stuttgart, la Orquesta
+Sinfónica de la Radio de Viena, la Orquesta del Teatro Colón, Ensemble
+Resonanz, Oulu Sinfonia Finlandia, y la Orquesta regional de Toscana
+(ORT). Más recientemente tuvo un aclamado debut con la Filarmónica de
+La Scala de Milán, dirigida por Susanna Mallki.
+
 # Francesco Dillon ha studiato a Firenze con Andrea Nannoni,
 # perfezionandosi in seguito con A. Baldovino, M. Brunello e
 # D. Geringas, e seguendo masterclasses di M. Rostropovich,
@@ -25,52 +54,10 @@
 # Firenze. Other very influential teachers were D. Geringas,
 # M. Brunello and A. Baldovino and for the composition S. Sciarrino.
 
-Francesco Dillon estudió con Andrea Nannoni, perfeccionandose luego
-con Amadeo Baldovino, Mario Brunello y David Geringas, atendiendo a
-las clases magistrales de Mstislav Rostropovich, Anner Bylsma y Miklós
+Estudió con Andrea Nannoni, perfeccionandose luego con Amadeo
+Baldovino, Mario Brunello y David Geringas, atendiendo a las clases
+magistrales de Mstislav Rostropovich, Anner Bylsma y Miklós
 Perényi. Fue alumno de composición de Salvatore Sciarrino.
-
-# Ad un' intensa attività solistica (con l'Orchestra nazionale della
-# RAI, l'Orchestra Haydn di Bolzano, l'Orchestra sinfonica siciliana,
-# Orchestra dei Pomeriggi musicali, Orchestra filarmonica marchigiana;
-# recentissimo è il suo acclamato debutto alla Biennale di Münich con
-# l'Orchestra della radio di Vienna (ORF)) affianca quella di
-# quartettista con il Quartetto Prometeo, vincitore di numerosi premi
-# internazionali (Prague Spring, dove ha conseguito il primo premio
-# assoluto; ARD Münich, Bordeaux). Il suo profondo interesse per la
-# contemporaneità lo ha portato a collaborare strettamente con i più
-# importanti compositori di oggi quali: G. Bryars, P. Glass,
-# V. Globokar, S. Gubaidulina, J. Harvey, T. Hosokawa, G. Kancheli,
-# A. Knaifel, H. Lachenmann, B. Lang, D. Lang, A. Lucier, A. Pärt,
-# H. Pouesseur, S. Reich, F. Romitelli, K.Saariaho, S. Sciarrino,
-# J. Zorn.
-
-# Beside his intense solo activity (recent successful debut in Munich
-# Biennale with ORF Wien, and Orchestra nazionale della RAI, Orchestra
-# Sinfonica Siciliana, Orchestra dei Pomeriggi Musicli, Orchestra
-# Haydn, Orchestra Filarmonica Marchigiana among the others) he's very
-# active as cellist of the Quartetto Prometeo (which tours regularly
-# all over the world).His deep interest in contemporary music led him
-# to collaborate closely with the most important composers of today
-# such as G. Bryars, P. Glass, V. Globokar, S.Gubaidulina, J. Harvey,
-# T. Hosokawa, G. Kancheli, A. Knaifel, H. Lachenmann, B. Lang,
-# D. Lang, A. Lucier, A. Part, H. Pousseur, S. Reich, F. Romitelli,
-# K. Saariaho, S. Sciarrino, J. Zorn.
-
-Además de una actividad solista intensa (con la Orquesta Nacional de
-la RAI, la Orquesta Haydn de Bolzano, la Orquesta Sinfónica siciliana,
-La /Orchestra i Pommerigi Musicali/, la Orquesta Filarmónica de Las
-Marcas, y su aclamado y reciente debut en la Bienal de Munich con la
-Orquesta de la Radio de Viena) integra el Cuarteto de Cuerdas
-Prometeo, ganador de muchos premios internacionales (Primavera de
-Praga, donde obtuvo el primer premio; ARD, Munich, Burdeos). Su
-profundo interés en la música contemporánea le ha llevado a trabajar
-en estrecha colaboración con los principales compositores de la
-actualidad, tales como Gavin Bryars, Philip Glass, Vinko Globokar,
-Sofia Gubaidulina, Jonathan Harvey, Toshio Hosokawa, Giya Kancheli,
-Alexander Knaifel, Helmut Lachenmann, Bernhard Lang, David Lang, Alvin
-Lucier, Arvo Pärt, Henri Pousseur, Steve Reich, Fausto Romitelli,
-Kaija Saariaho, Salvatore Sciarrino y John Zorn.
 
 # As a member of the internationally acclaimed group AlterEgo and as a
 # soloist, he is invited to play in all the major contemporary music
@@ -81,70 +68,82 @@ Kaija Saariaho, Salvatore Sciarrino y John Zorn.
 # Munich, Bordeaux. His performances are broadcasted by BBC, ARD,
 # Radio France, ORF, ABC, RAI, a.o.
 
-# Con l'ensemble Alter Ego, di cui fa parte stabilmente, e come
-# solista viene regolarmente invitato nei maggiori festivals di musica
-# contemporanea del mondo. Si è esibito in complessi di musica da
-# camera con partners quali I. Arditti, G. Carmignola, P. Farulli,
-# D. Geringas, V. Hagen, A. Lonquich, E. Pace, R. Schmidt,
-# S. Scodanibbio.
+#+BEGIN_SRC translate :src en :dest es :exports none
+  In 1993 he was one of the founders of the Quartetto Prometeo, a
+  chamber group of international acclaim and winner of numerous prizes
+  (Prague Spring, ARD Munich, Bordeaux) and recently honoured with the
+  Leone d’Argento award of the Biennale Musica of Venice. Dillon is also
+  a stable member of the Alter Ego ensemble which is regularly invited
+  to the major contemporary music festivals around the world. His
+  passion for chamber music has led to performances with musicians such
+  as Irvine Arditti, Mario Brunello, Giuliano Carmignola, Piero Farulli,
+  David Geringas, Veronika Hagen, Alexander Lonquich, Enrico Pace,
+  Jean-Guihen Queyras.
+#+END_SRC
 
-Con el ensamble /Alter Ego/, del cual es miembro permanente y también
-como solista, es invitado regularmente a los más importantes
-festivales de música contemporánea del mundo. Ha actuado en conjuntos
-de música de cámara junto a Irvine Arditti, Giuliano Carmignola, Piero
-Farulli, David Geringas, Veronika Hagen, Alexander Lonquich, Enrico
-Pace, Roland Schmidt y Stefano Scodanibbio.
+En 1993 fundo con sus compañeros el Cuarteto Prometeo, un grupo de
+cámara reconocido internacionalmente y ganador de numerosos premios
+(Primavera de Praga, ARD de Munich, Burdeos) y, recientemente
+galardonado con el León de Plata en la Bienal de Música de
+Venecia. Dillon es también un miembro estable del conjunto Alter Ego
+que está invitado regularmente a los principales festivales de música
+contemporánea de todo el mundo. Su pasión por la música de cámara ha
+dado lugar a actuaciones con músicos como Irvine Arditti, Mario
+Brunello, Giuliano Carmignola, Piero Farulli, David Geringas, Veronika
+Hagen, Alexander Lonquich, Enrico Pace y Jean-Guihen Queyras.
 
-# Le sue esecuzioni sono trasmesse da varie emittenti come BBC, RAI,
-# ARD, Radio France, ORF, ABC, fra le altre.
+#+BEGIN_SRC translate :src en :dest es :exports none
+  The profound interest in contemporary music which he has always
+  cultivated has led to solid collaborations with the major composers of
+  our time: Gavin Bryars, Ivan Fedele, Luca Francesconi, Stefano
+  Gervasoni, Philip Glass, Vinko Globokar, Sofija Gubaidulina, Jonathan
+  Harvey, Toshio Hosokawa, Giya Kancheli, Alexander Knaifel, Helmut
+  Lachenmann, David Lang, Alvin Lucier, Arvo Pärt, Henri Pousseur, Steve
+  Reich, Fausto Romitelli, Kaija Saariaho, Salvatore Sciarrino and with
+  cult experimental musicians such as Matmos, and Pansonic, William
+  Basinsky and John Zorn.
+#+END_SRC
 
-Sus interpretaciones se transmiten por diversas emisoras como la BBC,
-RAI, ARD, /Radio France/, ORF, ABC, entre otros.
+El profundo interés por la música contemporánea que ha cultivado desde
+siempre, ha dado lugar a muchas colaboraciones con los principales
+compositores de nuestro tiempo: Gavin Bryars, Ivan Fedele, Luca
+Francesconi, Stefano Gervasoni, Philip Glass, Vinko Globokar, Sofija
+Gubaidulina, Jonathan Harvey, Toshio Hosokawa , Giya Kancheli,
+Alexander Knaifel, Helmut Lachenmann, David Lang, Alvin Lucier, Arvo
+Pärt, Henri Pousseur, Steve Reich, Fausto Romitelli, Kaija Saariaho,
+Salvatore Sciarrino y con los músicos experimentales «de culto» como
+Matmos, Pansonic, William Basinsky y John Zorn.
 
-# He recorded for the labels Aulos, Brilliant, Dynamic, ECM, Kairos,
-# Ricordi, Stradivarius, Die Schachtel and Touch. His most recent
-# releases are the first world recordings of Variazioni for cello and
-# orchestra by Sciarrino ,rewarded with the prestigious "Diapason
-# d'or" , the recently discovered Ballata by Scelsi with RAI
-# Orchestra, an album of Schumann rarities and the complete cello
-# works by Liszt for Brilliant Classics. He has taught in the Scuola
-# di Musica di Fiesole for more then 10 years and given masterclasses
-# for various national and international institutions such as
-# Tchaikovsky Conservatory in Moscow, Pacific University (Us), Untref
-# in Buenos Aires, Manchester University.
+#+BEGIN_SRC translate :src en :dest es :exports none
+  Dillon's performances have been transmitted by such important
+  broadcasters as the BBC, RAI, ARD, Radio France, ORF, the Australian
+  Broadcasting Corporation and WDR. He has recorded for the ECM label,
+  as well as Kairos, Ricordi, Stradivarius, Die Schachtel and Touch. He
+  recently recorded for the first time, Variations by Salvatore
+  Sciarrino which received the Diapason d’0r prize, and Ballatta by
+  Giacinto Scelsi, both with the Italian National Radio Orchestra
+  (RAI). As a duo with the pianist Emanuele Torquati, he has brought out
+  three CDs of rare music of Schumann and the complete works for cello
+  by Franz Liszt for Brilliant Classics. Along with his concert activity
+  there have been teaching experiences in institutions such as the
+  School of Music of Fiesole, the Tchaikovsky Conservatory of Moscow,
+  the Pacific University in California, Untref-Buenos Aires, Manchester
+  University. From 2010 he has been artistic director of the season of
+  contemporary music Music@villaromana in Florence.
+#+END_SRC
 
-# Ha inciso per etichette quali Aulos, Dynamic, Kairos, Ricordi,
-# Stradivarius, Die Schachtel e Touch. Le sue ultime registrazioni
-# come solista sono la prima incisione, rispettivamente, delle
-# Variazioni di S. Sciarrino (premiata col Diapason d'or) e della
-# Ballata di G. Scelsi, ambedue con l'orchestra della RAI; in duo con
-# il pianista Emanuele Torquati un doppio cd di rarità schumanniane e
-# l'integrale delle opere per violoncello di F. Liszt per la Brilliant
-# Classics. Ha insegnato per molti anni alla Scuola di musica di
-# Fiesole e tenuto masterclasses in istituzioni quali Conservatorio
-# Cajkovskij di Mosca, Pacific University (California), Untref-Buenos
-# Aires, Manchester University.
-
-Ha grabado para sellos como Aulos, Dynamic, Kairos, Ricordi, Schachtel
-Stradivarius, Die y Touch. Sus últimos registros como solista son: las
-primeras grabaciones de las /Variazioni/ de Salvatore Sciarrino
-(galardonado con el /Diapason d'Or/) y la /Ballata/ de Giacinto
-Scelsi, ambas con la orquesta de la RAI, a dúo con el pianista
-Emanuele Torquati un disco compacto doble de rarezas de Schumann y las
-obras completas de Franz Liszt para violonchelo para el sello
-Brilliant Classics.
-
-Enseñó durante muchos años en la Escuela de Música de Fiesole e
-impartió clases magistrales en instituciones como el Conservatorio
-Tchaikovsky de Moscú, la /Pacific University/ en California, la
-Universidad Nacional de Tres de Febrero en Buenos Aires y la
-Universidad de Manchester.
-
-# Dal 2010 è il direttore artistico della stagione di musica
-# contemporanea "Music@villaromana" a Firenze.
-
-Desde 2010 es el director artístico de la temporada de música
-contemporánea /Music@Villaromana/ en Florencia.
-
-# Since 2010 he is artistic director of the contemporary music series
-# Music@villaromana in Firenze.
+Las actuaciones de Dillon se han transmitido por radiodifusoras tan
+importantes como la BBC, la RAI, la ARD, Radio France, la ORF, la
+Australian Broadcasting Corporation y la WDR. Ha grabado para el sello
+ECM, así como Kairos, Ricordi, Stradivarius, Die Schachtel y
+Touch. Grabó por primera vez, las /Variazioni/ de Salvatore Sciarrino
+que fue galardonado con el /Diapason d'Or/ y la /Ballata/ de Giacinto
+Scelsi, ambas con la orquesta de la RAI. A dúo con el pianista
+Emanuele Torquati grabó tres discos: un disco compacto doble de
+rarezas de Schumann y las obras completas de Franz Liszt para
+violonchelo para el sello Brilliant Classics. Junto a su actividad de
+conciertos fue docentes en instituciones como la Escuela de Música de
+Fiesole, el Conservatorio Tchaikovsky de Moscú, la Universidad del
+Pacífico en California, la UNTREF y la Universidad de
+Manchester. Desde 2010 ha sido director artístico del ciclo de música
+contemporánea Music@Villaromana en Florencia.
