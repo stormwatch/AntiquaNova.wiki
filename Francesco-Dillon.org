@@ -111,8 +111,8 @@ Francesconi, Stefano Gervasoni, Philip Glass, Vinko Globokar, Sofija
 Gubaidulina, Jonathan Harvey, Toshio Hosokawa , Giya Kancheli,
 Alexander Knaifel, Helmut Lachenmann, David Lang, Alvin Lucier, Arvo
 Pärt, Henri Pousseur, Steve Reich, Fausto Romitelli, Kaija Saariaho,
-Salvatore Sciarrino y con los músicos experimentales «de culto» como
-Matmos, Pansonic, William Basinsky y John Zorn.
+Salvatore Sciarrino y con músicos experimentales de culto como Matmos,
+Pansonic, William Basinsky y John Zorn.
 
 #+BEGIN_SRC translate :src en :dest es :exports none
   Dillon's performances have been transmitted by such important
