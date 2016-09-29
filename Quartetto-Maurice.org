@@ -142,13 +142,12 @@ Lorieux (IRCAM).
 # "Association Pro Quartet" and Citè des Arts, with the valuable help
 # of Franck Chevalier (Quatuor Diotima) and Gregoire Lorieux.
 
-El Cuarteto ha interpretado /Tensio/ de Philippe Manoury —una de las
-composiciones situadas más a la vanguardia en el campo de la
-experimentación con las nuevas tecnologías musicales—, en el festival
-ManiFeste 2015 del IRCAM en París, luego de una sesión de estudio en
-la asociación Pro Quartet y la /Citè des Arts/, con la invaluable
-ayuda de Franck Chevalier (Cuarteto Diotima) y Gregoire Loireux
-(IRCAM).
+El Cuarteto ha interpretado /Tensio/ de Philippe Manoury
++—una de las composiciones situadas más a la vanguardia en el campo de la experimentación con las nuevas tecnologías musicales—+,
+en el festival ManiFeste 2015 del IRCAM en París, luego de una sesión
+de estudio en la asociación Pro Quartet y la /Citè des Arts/, con la
+invaluable ayuda de Franck Chevalier (Cuarteto Diotima) y Gregoire
+Loireux (IRCAM).
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Il Quartetto si è esibito inoltre in concerti in tutta Italia e
