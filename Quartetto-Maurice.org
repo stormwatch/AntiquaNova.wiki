@@ -70,9 +70,9 @@ Academia del Cuarteto con los profesores más importantes de música de
 cámara: Hatto Beyerle (Cuarteto Alban Berg), György y Marta Kurtág,
 Andreas Keller (Cuarteto Keller), Peter Cropper (Cuarteto Linsday),
 Piero Farulli (Cuarteto Italiano), Vladimir Mendellssohn (Cuarteto
-Enesco). También estudió con Christophe Giovaninetti (Cuarteto Ysaye)
-en Paris durante un año en el Conservatorio de París. Por último,
-exploró el repertorio contemporáneo con Roham de Saram, Irvine
+Enesco). También estudió con Christophe Giovaninetti (Cuarteto Ysaye,
+Cuarteto Elysèe) durante un año en el Conservatorio de París. Por
+último, exploró el repertorio contemporáneo con Roham de Saram, Irvine
 Arditti, Lucas Fels y Graeme Jennings, del Cuarteto Arditti, Francesco
 Dillon (Cuarteto Prometo), Franck Chevalier (Cuarteto Diotima), Josef
 Klusoň (Cuarteto Prazak), Helmut Lachenmann y Philippe Manoury.
@@ -84,21 +84,10 @@ l’esigenza di porre in primo piano la musica contemporanea, fino a
 farla diventare l'essenza artistica del Quartetto.
 #+END_SRC
 
-#+RESULTS:
-: Los cuatro artistas se manifiestan desde el principio de su camino la necesidad de centrar la atención en la música contemporánea, hasta que se convierte en la esencia artística del Cuarteto.
-
-Los cuatro intérpretes han manifiestado desde el principio de su
++Los cuatro intérpretes han manifiestado desde el principio de su
 camino la exigencia de poner la música contemporánea en primer plano
-de modo que ella sea su escencia artística.
+de modo que ella sea su escencia artística.+
 
-
-# Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
-# Ivan Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano
-# Scodanibbio, Philip Glass, Matteo Franceschini, Andrea Agostini,
-# Valerio Murat, Kristian Ireland. They premiered music by Marco Momi
-# and Ryan Carter (world premiere), Odd Sneeggen, Mayke Nas, Guido
-# Baggiani (Italian premiere). Andrea Portera, Ryan Carter and Luiz
-# E. Casteloes have dedicated new compositions to the Maurice Quartet.
 
 #+BEGIN_SRC translate :src it :dest es :exports none
   Il repertorio comprende musiche del Novecento storico fino ad arrivare
@@ -113,6 +102,16 @@ de modo que ella sea su escencia artística.
   Raffaele Grimaldi).
 #+END_SRC
 
+#+BEGIN_SRC translate :src en :dest es
+Their repertoire includes music by Gyorgy Ligeti, Helmut Lachenmann,
+Ivan Fedele, Fausto Romitelli, Georg Friedrich Haas, Stefano
+Scodanibbio, Philip Glass, Matteo Franceschini, Andrea Agostini,
+Valerio Murat, Kristian Ireland. They premiered music by Marco Momi
+and Ryan Carter (world premiere), Odd Sneeggen, Mayke Nas, Guido
+Baggiani (Italian premiere). Andrea Portera, Ryan Carter and Luiz
+E. Casteloes have dedicated new compositions to the Maurice Quartet.
+#+END_SRC
+
 # The Quartet cooperated with /nu/thing, a collective of Italian
 # composers (Eric Maestri, Andrea Sarto, Andrea Agostini, Raffaele
 # Grimaldi, Daniele Ghisi).
@@ -121,12 +120,14 @@ Su repertorio abarca desde el /Novecento/ histórico hasta György
 Ligeti, Iannis Xenakis, Helmut Lachenmann, Ivan Fedele, Fausto
 Romitelli, Georg Friedrich Haas, Stefano Scodanibbio, Philiph Glass,
 Matteo Franceschini, Marco Momi, Andrea Agostini, Valerio Murat, Odd
-Sneeggen, Mayke Nas, Kristian Ireland... Algunos compositores han
-dedicado al Cuarteto Maurice sus nuevas obras: Andrea Portera, Luiz
-E.\nbsp Casteloes, Ryan Carter e Silvia Borzelli y ha colaborado con
-el colectivo de compositores italianos /nu/thing (Eric Maestri, Marco
-Momi, Andrea Agostini, Daniele Ghisi, Andrea Sarto, Raffaele
-Grimaldi).
+Sneeggen, Mayke Nas, Kristian Ireland entre otros. Algunos
+compositores han dedicado al Cuarteto Maurice sus nuevas obras: Andrea
+Portera, Luiz E.\nbsp Casteloes, Ryan Carter e Silvia Borzelli y el
+cuarteto ha colaborado con el colectivo de compositores italianos
+/nu/thing (Eric Maestri, Marco Momi, Andrea Agostini, Daniele Ghisi,
+Andrea Sarto y Raffaele Grimaldi). Han estrenaron música de Marco Momi
+y Ryan Carter (estreno mundial), Odd Sneeggen, Mayke Nas y Guido
+Baggiani (estreno italiano).
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Il Quartetto ha eseguito "Tensio" di Philippe Manoury, una delle
@@ -144,12 +145,13 @@ Lorieux (IRCAM).
 # "Association Pro Quartet" and Citè des Arts, with the valuable help
 # of Franck Chevalier (Quatuor Diotima) and Gregoire Lorieux.
 
-El Cuarteto ha interpretado /Tensio/ de Philippe Manoury, una de las
-composiciones más a la vanguardia en el campo de la experimentación de
-las nuevas tecnologías musicales, en el festival ManiFeste 2015 del
-IRCAM en París, luego de una sesión de estudio en la asociación Pro
-Quartet y la /Citè des Arts/, con la invaluable ayuda de Franck
-Chevalier (Cuarteto Diotima) y Gregoire Loireux (IRCAM).
+El Cuarteto ha interpretado /Tensio/ de Philippe Manoury —una de las
+composiciones situadas más a la vanguardia en el campo de la
+experimentación con las nuevas tecnologías musicales—, en el festival
+ManiFeste 2015 del IRCAM en París, luego de una sesión de estudio en
+la asociación Pro Quartet y la /Citè des Arts/, con la invaluable
+ayuda de Franck Chevalier (Cuarteto Diotima) y Gregoire Loireux
+(IRCAM).
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Il Quartetto si è esibito inoltre in concerti in tutta Italia e
@@ -231,7 +233,7 @@ y Leonardo Zunica.
   pinerolese “Fahrenhote”.
 #+END_SRC
 
-El Cuarteto Maurice es también director artístico de varios eventos
++El Cuarteto Maurice es también director artístico de varios eventos
 culturales: colabora con la asociación /La Terra Galleggiante/ en la
 dirección artística del festival de teatro, música y danza /In
 Prossimità/, ha colaborado en Turín con la galería de arte
@@ -239,7 +241,7 @@ contemporáneo /Cripta Settequattrosette/ para el mini festival de
 música contemporánea «4», fue el promotor y director artístico de la
 Transition Classic Orchestra (orquesta de cuerdas de música
 contemporánea dirigida por Carlo Boccadoro) y del festival de música
-de Pinerolo /Fahrenhote/.
+de Pinerolo /Fahrenhote/.+
 
 #+BEGIN_SRC translate :src it :dest es :exports none
 Nel 2016 il quartetto riceve una borsa di studio come migliore
