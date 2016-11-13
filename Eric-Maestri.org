@@ -1,0 +1,153 @@
+#+OPTIONS: ':t *:t -:t ::t <:t H:3 \n:nil ^:t arch:headline author:t
+#+OPTIONS: c:nil creator:nil d:(not "LOGBOOK") date:t e:t email:nil
+#+OPTIONS: f:t inline:t num:nil p:nil pri:nil prop:nil stat:t tags:t
+#+OPTIONS: tasks:t tex:t timestamp:t title:t toc:nil todo:t |:t
+#+TITLE: Eric Maestri
+#+DATE: <2016-09-19 lun>
+#+AUTHOR: Ezequiel Birman
+#+EMAIL: ebirman77@gmail.com
+#+LANGUAGE: es
+#+SELECT_TAGS: export
+#+EXCLUDE_TAGS: noexport
+#+CREATOR: Emacs 24.5.1 (Org mode 8.3.4)
+
+#+DESCRIPTION: Breve biografía
+#+KEYWORDS: música, compositor
+
+[[http://www.ericmaestri.eu/wp-content/uploads/2013/05/MG_9340-1200x1800.jpg]]
+
+
+#+BEGIN_SRC translate :src it :dest es :exports none
+  Eric Maestri (1980) è un compositore italiano. Attualmente vive e
+  lavora in Francia ma non ritiene, musicalmente, che esistano
+  confini. Ha scritto opere strumentali, vocali, elettroniche e miste e
+  pubblica i suoi lavori in collaborazione con l’editore italiano Suvini
+  Zerboni. Il primo lavoro che riconosce s’intitola “La musica che non
+  ho in mente” (2001), un brano di teatro musicale che racchiude in
+  germe tutte le tematiche che la sua musica sviluppa, al confine tra
+  riflessione (speculazione) sulla musica stessa, auto-analisi
+  psicologica del fenomeno creativo e sensazione del tempo che passa e
+  che, tramite l’esperienza, proietta immagini (fantasmi) nella
+  dimensione del futuro. In questo brano l’aspetto della scrittura
+  costituisce l’elemento centrale in quanto aspetto concreto e
+  concettuale del comporre: la scrittura è pensata come potrebbe forse
+  intenderla Derrida, in quanto archi-scrittura. Una tale prospettiva
+  permette di pensare la composizione come un atto complesso che
+  proietta luce sui fenomeni naturali e psicologici legati al
+  divenire. Questo percorso prosegue in maniera coerente fino agli
+  ultimi lavori (Pieghe, Celestografia, Visioni – spettacolo per
+  elettronica, luci e ensemble, in prima esecuzione alla Biennale di
+  Venezia nel 2013 -, Le cose, La musica è uno specchio trasparente,
+  Ancora ancora la notte). Eric Maestri fa parte, in quanto
+  co-fondatore, di /nu/thing, gruppo di compositori animatori del blog
+  www.nuthing.eu e autori di opere collettive.
+#+END_SRC
+
+  Eric Maestri (1980) es un compositor italiano. Actualmente vive y
+  trabaja en Francia, pero cree que, incluso musicalmente, no existen
+  las fronteras. Escribió obras instrumentales, vocales, electrónicas
+  y mixtas y publica sus trabajos en colaboración con la editorial
+  italiana Suvini Zerboni. La primera obra de su catálogo intitulada
+  /La musica che non ho in mente/ (La Música que no Tengo en Mente)
+  (2001), una obra de teatro musical que contiene en germen todas las
+  cuestiones que su música posterior desarrollaría, en la frontera de
+  la reflexión (la especulación) en la música en sí, análisis de
+  auto-psicológica del fenómeno creativo y la sensación del paso del
+  tiempo y que, por experiencia, proyecta imágenes (fantasmas) en la
+  dimensión del futuro. En esta pieza la aparición de la /escritura/
+  es el elemento central, como aspecto concreto y conceptual de la
+  composición: la escritura se piensa como tal vez podría entenderlo
+  Derrida, como archi-escritura. Esta perspectiva le permite pensar en
+  la composición como un acto complejo que arroja luz sobre los
+  fenómenos naturales y psicológicos del devenir . Esta ruta sigue
+  constantemente a sus últimos trabajos (/Pieghe, Celestografia,
+  Visioni/ –Espectáculo para electrónica, iluminación y ensamble,
+  estrenado en la Bienal de Venecia en 2013– /Le cose, La musica è uno
+  specchio trasparente, Ancora ancora la notte/). Eric Maestri es
+  co-fundador de /nu/thing, grupo de compositores cuyas activades son
+  documentadas en el blog [[http://www.nuthing.eu][www.nuthing.eu]] y cuyos miembros han escrito
+  obras en colaboración.
+
+
+#+BEGIN_SRC translate :src it :dest es :exports none
+   Negli ultimi anni Eric Maestri ha collaborato strettamente con il
+   Quartetto Maurice, il Quartetto Diotima, il Quartetto Prometeo,
+   l’ensemble musikFabrik, l’ensemble Vortex, l’Ensemble Nomad, l’Instant
+   donné, il Choeur de chambre de Strasbourg, l’Ensemble L’Imaginaire, La
+   Dolce Maniera, Berlin Piano Percussion, Ensemble Insomnio, L’Arsenale
+   e, tra i solisti, Francesco d’Orazio, Keiko Murakami, Valentina
+   Coladonato, Georgia Privitera, Saori Furukawa, Luigi Gaggero, Franco
+   Venturini e Emanuele Torquati. Eric Maestri è fondatore e direttore
+   artistico de l’ensemble L’Imaginaire. In questo ambito ha prodotto più
+   di quaranta concerti. Ha inoltre ideato e diretto due edizioni (2012 e
+   2013) del festival “Minifest de musique de demain” a Strasburgo.
+   La musica di Eric Maestri è stata eseguita a Tokyo Opera City (2016),
+   Fondation ProQuartet (2016), Muziekgebouw aan’t IJ, Amsterdam (2015 –
+   2008), Biennale di Venezia (2013, 2011), IIC di Parigi (2015: concerto
+   monografico), Fajr Music Festival – Teheran (2015), Festival Ditat
+   Terra (2014), Verso Traiettorie (2013), Milano Musica (2012),
+   Fondation Royaumont-Voix Nouvelles (2012), Unione Musicale (2012),
+   Festival Agora, IRCAM – Centre Pompidou (2010–11), Fondazione
+   Spinola-Banna per l’arte (2011), Konzerthaus Berlin (2013, 2010),
+   diffusa da Radio Rai, Radio France e NPO (Paesi Bassi).
+#+END_SRC
+#+BEGIN_SRC translate :src it :dest es :exports none
+Nel 2016 uscirà, per l’etichetta Stradivarius, il primo disco
+monografico, Le Cose, interpretato dall’ensemble L’Instant Donné.
+#+END_SRC
+
+En los últimos años, Maestri ha colaborado estrechamente con los
+cuartetos Maurice, Diotima, y Prometeo, con los ensambles musikFabrik,
+Vortex, Nomad, l’Instant donné, el Coro de Cámara de Estrasburgo,
+L’Imaginaire, La Dolce Maniera, Berlin Piano Percussion, Insomnio,
+L’Arsenale y los solistas Francesco d’Orazio, Keiko Murakami,
+Valentina Coladonato, Georgia Privitera, Saori Furukawa, Luigi
+Gaggero, Franco Venturini y Emanuele Torquati. Maestri es el fundador
+y director artístico del Ensemble L'Imaginaire. Con ellos ha producido
+más de cuarenta conciertos. También programó y dirigió dos ediciones
+(2012 y 2013) del festival Minifest de Musique de Demain en
+Estrasburgo.  La música de Maestri ha sido interpretada en Tokyo Opera
+City (2016), Fondation ProQuartet (2016), Muziekgebouw aan’t IJ,
+Amsterdam (2015 – 2008), Biennale di Venezia (2013, 2011), IIC di
+Parigi (2015: concierto monográfico), Fajr Music Festival – Teheran
+(2015), Festival Distat Terra (2014), Verso Traiettorie (2013), Milano
+Musica (2012), Fondation Royaumont-Voix Nouvelles (2012), Unione
+Musicale (2012), Festival Agora, IRCAM – Centre Pompidou (2010–11),
+Fondazione Spinola-Banna per l’arte (2011), Konzerthaus Berlin (2013,
+2010), y transmitida por las radios RAI, Radio France y NPO (Paises
+Bajos). En 2016 el sello discográfico Stradivarius publicará su primer
+registro monográfico /Le Cose/ interpretado por el Ensamble L’Instant
+Donné.
+
+#+BEGIN_SRC translate :src it :dest es :exports none 
+  Eric Maestri si è formato nei conservatori di Brescia e di Torino,
+  dove ha ottenuto il diploma di composizione. Si è perfezionato al
+  conservatorio di Strasburgo e all’IRCAM di Parigi. Eric Maestri è
+  inoltre dottore in composizione (PhD) dell’Università di Huddersfield
+  (UK). Suoi insegnanti sono stati Gilberto Bosco, Ivan Fedele e Yan
+  Maresz. Eric Maestri è stato nominato per il Gaudemus Music Prize 2008
+  – Amsterdam. Durante la sua formazione, Eric Maestri è stato
+  selezionato dal comitato di lettura dell’IRCAM (2009 e 2010), per le
+  accademie Acanthes (2007 – 08), Darmstadt Ferienkursen (2010) e dalla
+  Fondation Royamount (Voix Nouvelles 2012). Ha beneficiato, dal 2011 al
+  2013, di una borsa di studio della Fondazione de Sono. Musicologo, si
+  occupa di storia e analisi della musica elettronica e mista. Insegna
+  all’università di Strasburgo e ha insegnato al conservatorio di
+  Strasburgo. http://www.ericmaestri.eu/
+#+END_SRC
+
+Maestri se formó en los conservatorios de Brescia y Torino, donde
+obtuvo su diploma en composición. Amplía sus estudios en el
+conservatorio de Estrasburgo y en el IRCAM de París. Maestri es
+también Doctor en Composición por la Universidad de Huddersfield
+(Reino Unido). Sus maestros fueron Gilberto Bosco, Ivan Fedele y Yan
+Maresz. Fue nominado para el Premio Gaudeamus Music Prize 2008
+(Amsterdam). Durante sus estudios participó del comité de lectura del
+IRCAM (2009 y 2010), de la Acanthes Academy (2007 y 2008), de los
+Cursos de Verano de Darmstadt (2010) y de la Fondation Royaumont (Voix
+Nouvelles 2012). Fue beneficiario, desde 2011 hasta 2013, de una beca
+de la Fondazione de Sono. Se interesa como musicólogo de la historia y
+el análisis de la música electrónica y mixta. Es profesor de la
+Universidad y del Conservatorio de Estrasburgo.
+
+http://www.ericmaestri.eu/
