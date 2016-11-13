@@ -14,6 +14,15 @@
 #+DESCRIPTION: Breve biografía
 #+KEYWORDS: música, cuarteto, cuerdas
 
+Georgia Privitera, violín.
+
+Laura Bertolino, violín.
+
+Francesco Vernero, viola.
+
+Aline Privitera, violoncello.
+
+
 #+BEGIN_SRC translate :src it :dest es :exports none
 Vincitore del XXXV Premio della Critica Musicale "Franco Abbiati" 2015
 dedicato a Piero Farulli, il Quartetto Maurice è stato fondato nel
@@ -250,11 +259,3 @@ edición del curso de verano de Darmstadt de música contemporánea. El
 premio fue otorgado por el jurado del Premio de Música Kranichstein
 integrado por la compositora Joanna Bailie, la acordionista Eva
 Zöllner y el curador Thorbjørn Tønder Hansen.
-
-Georgia Privitera, violín.
-
-Laura Bertolino, violín.
-
-Francesco Vernero, viola.
-
-Aline Privitera, violoncello.
