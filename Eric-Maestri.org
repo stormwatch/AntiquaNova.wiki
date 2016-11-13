@@ -43,30 +43,29 @@
   www.nuthing.eu e autori di opere collettive.
 #+END_SRC
 
-  Eric Maestri (1980) es un compositor italiano. Actualmente vive y
-  trabaja en Francia, pero cree que, incluso musicalmente, no existen
-  las fronteras. Escribió obras instrumentales, vocales, electrónicas
-  y mixtas y publica sus trabajos en colaboración con la editorial
-  italiana Suvini Zerboni. La primera obra de su catálogo intitulada
-  /La musica che non ho in mente/ (La Música que no Tengo en Mente)
-  (2001), una obra de teatro musical que contiene en germen todas las
-  cuestiones que su música posterior desarrollaría, en la frontera de
-  la reflexión (la especulación) en la música en sí, análisis de
-  auto-psicológica del fenómeno creativo y la sensación del paso del
-  tiempo y que, por experiencia, proyecta imágenes (fantasmas) en la
-  dimensión del futuro. En esta pieza la aparición de la /escritura/
-  es el elemento central, como aspecto concreto y conceptual de la
-  composición: la escritura se piensa como tal vez podría entenderlo
-  Derrida, como archi-escritura. Esta perspectiva le permite pensar en
-  la composición como un acto complejo que arroja luz sobre los
-  fenómenos naturales y psicológicos del devenir . Esta ruta sigue
-  constantemente a sus últimos trabajos (/Pieghe, Celestografia,
-  Visioni/ –Espectáculo para electrónica, iluminación y ensamble,
-  estrenado en la Bienal de Venecia en 2013– /Le cose, La musica è uno
-  specchio trasparente, Ancora ancora la notte/). Eric Maestri es
-  co-fundador de /nu/thing, grupo de compositores cuyas activades son
-  documentadas en el blog [[http://www.nuthing.eu][www.nuthing.eu]] y cuyos miembros han escrito
-  obras en colaboración.
+  Eric Maestri (1980, Italia) vive y trabaja en Francia actualmente,
+  pero no cree, musicalmente, en la existencia de fronteras. Escribió
+  obras instrumentales, vocales, electrónicas y mixtas y publica sus
+  trabajos en colaboración con la editorial italiana Suvini
+  Zerboni. La primera obra de su catálogo intitulada /La musica che
+  non ho in mente/ (La Música que no Tengo en Mente) (2001), una obra
+  de teatro musical que contiene en germen todas las cuestiones que su
+  música posterior desarrollaría, en la frontera de la reflexión (la
+  especulación) en la música en sí, auto-análisis psicológico del
+  fenómeno creativo y la sensación del paso del tiempo cuya
+  experiencia proyecta imágenes (fantasmas) en la dimensión del
+  futuro. En este trabajo, el tópico de la /escritura/ es el elemento
+  central, como un aspecto concreto y conceptual de la composición: la
+  escritura se piensa como acaso podría entenderlo Derrida, como
+  archi-escritura. Esta perspectiva le permite pensar en la
+  composición como un acto complejo que arroja luz sobre los fenómenos
+  naturales y psicológicos del devenir. Continúa este camino en sus
+  últimas obras (/Pieghe, Celestografia, Visioni/ –Espectáculo para
+  electrónica, iluminación y ensamble, estrenado en la Bienal de
+  Venecia en 2013– /Le cose, La musica è uno specchio trasparente,
+  Ancora ancora la notte/). Eric Maestri es co-fundador de /nu/thing,
+  grupo de compositores cuyas activades son documentadas en el blog
+  [[http://www.nuthing.eu][www.nuthing.eu]] y cuyos miembros han escrito obras en colaboración.
 
 
 #+BEGIN_SRC translate :src it :dest es :exports none
