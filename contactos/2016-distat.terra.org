@@ -5,13 +5,15 @@
 #+OPTIONS: ':t *:t -:t ::t <:t H:3 \n:nil ^:t arch:headline author:t
 #+OPTIONS: c:nil creator:comment d:(not "LOGBOOK") date:t e:t
 #+OPTIONS: email:nil f:t inline:t num:t p:t pri:nil stat:t tags:t
-#+OPTIONS: tasks:t tex:t timestamp:t toc:nil todo:t |:t
+#+OPTIONS: tasks:t tex:t timestamp:t toc:nil todo:t |:t prop:t
 #+CREATOR: Emacs 25.1.1 (Org mode 8.2.10)
 #+DESCRIPTION:
 #+EXCLUDE_TAGS: noexport
 #+KEYWORDS:
 #+LANGUAGE: es
 #+SELECT_TAGS: export
+
+
 
 * Ezequiel Birman
 :PROPERTIES:
