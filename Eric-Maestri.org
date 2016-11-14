@@ -47,7 +47,7 @@
   pero descree, musicalmente, de la existencia de fronteras. Escribió
   obras instrumentales, vocales, electrónicas y mixtas y publica sus
   trabajos en colaboración con la editorial italiana Suvini
-  Zerboni. La primera obra de su catálogo intitulada /La musica che
+  Zerboni. +La primera obra de su catálogo intitulada /La musica che
   non ho in mente/ (La Música que no Tengo en Mente) (2001), una obra
   de teatro musical que contiene en germen todas las cuestiones que su
   música posterior desarrollaría, en la frontera de la reflexión (la
@@ -63,7 +63,7 @@
   últimas obras (/Pieghe, Celestografia, Visioni/ –Espectáculo para
   electrónica, iluminación y ensamble, estrenado en la Bienal de
   Venecia en 2013– /Le cose, La musica è uno specchio trasparente,
-  Ancora ancora la notte/). Eric Maestri es co-fundador de /nu/thing,
+  Ancora ancora la notte/).+ Eric Maestri es co-fundador de /nu/thing,
   grupo de compositores cuyas activades son documentadas en el blog
   [[http://www.nuthing.eu][www.nuthing.eu]] y cuyos miembros han escrito obras en colaboración.
 
@@ -107,16 +107,16 @@ más de cuarenta conciertos. También programó y dirigió dos ediciones
 (2012 y 2013) del festival Minifest de Musique de Demain en
 Estrasburgo.  La música de Maestri ha sido interpretada en Tokyo Opera
 City (2016), Fondation ProQuartet (2016), Muziekgebouw aan’t IJ,
-Amsterdam (2015 – 2008), Biennale di Venezia (2013, 2011), IIC di
+Amsterdam (2015 a 2008), Biennale di Venezia (2013, 2011), IIC di
 Parigi (2015: concierto monográfico), Fajr Music Festival – Teheran
 (2015), Festival Distat Terra (2014), Verso Traiettorie (2013), Milano
 Musica (2012), Fondation Royaumont-Voix Nouvelles (2012), Unione
-Musicale (2012), Festival Agora, IRCAM – Centre Pompidou (2010–11),
-Fondazione Spinola-Banna per l’arte (2011), Konzerthaus Berlin (2013,
-2010), y transmitida por las radios RAI, Radio France y NPO (Paises
-Bajos). En 2016 el sello discográfico Stradivarius publicará su primer
-registro monográfico /Le Cose/ interpretado por el Ensamble L’Instant
-Donné.
+Musicale (2012), Festival Agora, IRCAM – Centre Pompidou (2010 y
+2011), Fondazione Spinola-Banna per l’arte (2011), Konzerthaus Berlin
+(2013, 2010), y transmitida por las radios RAI, Radio France y NPO
+(Paises Bajos). En 2016 el sello discográfico Stradivarius publicará
+su primer registro monográfico /Le Cose/ interpretado por el Ensamble
+L’Instant Donné.
 
 #+BEGIN_SRC translate :src it :dest es :exports none 
   Eric Maestri si è formato nei conservatori di Brescia e di Torino,
